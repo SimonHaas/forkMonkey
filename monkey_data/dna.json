@@ -1,8 +1,8 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "79f0637cadfc010c",
-  "mutation_count": 208,
+  "dna_hash": "12bbb51dc97e3143",
+  "mutation_count": 211,
   "birth_timestamp": 847290,
   "traits": {
     "body_color": {
@@ -11,14 +11,14 @@
       "gene_sequence": "5713892a"
     },
     "face_expression": {
-      "value": "mischievous",
+      "value": "wise",
       "rarity": "uncommon",
-      "gene_sequence": "d6a9b234"
+      "gene_sequence": "593ecbaf"
     },
     "accessory": {
-      "value": "monocle",
+      "value": "headphones",
       "rarity": "uncommon",
-      "gene_sequence": "4b7e2599"
+      "gene_sequence": "c1193660"
     },
     "pattern": {
       "value": "solid",
@@ -26,9 +26,9 @@
       "gene_sequence": "a55312dd"
     },
     "background": {
-      "value": "mountains",
+      "value": "city",
       "rarity": "uncommon",
-      "gene_sequence": "ec41435d"
+      "gene_sequence": "2071a1d4"
     },
     "special": {
       "value": "sparkles",
