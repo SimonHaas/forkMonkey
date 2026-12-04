@@ -1,14 +1,14 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "71bee494bdcad8d3",
-  "mutation_count": 213,
+  "dna_hash": "19193d9a2ae77caa",
+  "mutation_count": 216,
   "birth_timestamp": 847290,
   "traits": {
     "body_color": {
-      "value": "crystal",
-      "rarity": "legendary",
-      "gene_sequence": "5713892a"
+      "value": "green",
+      "rarity": "rare",
+      "gene_sequence": "bd474567"
     },
     "face_expression": {
       "value": "wise",
@@ -16,14 +16,14 @@
       "gene_sequence": "593ecbaf"
     },
     "accessory": {
-      "value": "sunglasses",
+      "value": "crown",
       "rarity": "uncommon",
-      "gene_sequence": "128d27c9"
+      "gene_sequence": "fa89ebac"
     },
     "pattern": {
-      "value": "solid",
+      "value": "gradient",
       "rarity": "common",
-      "gene_sequence": "a55312dd"
+      "gene_sequence": "8f053269"
     },
     "background": {
       "value": "forest",
@@ -36,5 +36,5 @@
       "gene_sequence": "18ebc4a5"
     }
   },
-  "rarity_score": 31.666666666666664
+  "rarity_score": 23.333333333333332
 }
