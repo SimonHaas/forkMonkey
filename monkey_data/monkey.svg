@@ -49,17 +49,11 @@
     </linearGradient>
     <clipPath id="head-clip"><ellipse cx="200" cy="200" rx="110" ry="115"/></clipPath>
 </defs>
-<rect width="400" height="400" fill="#1A4D1A"/>
-<polygon points="40,380 20,380 40,330" fill="#0D3D0D" opacity="0.5"/>
-<polygon points="40,380 60,380 40,330" fill="#1A5C1A" opacity="0.5"/>
-<polygon points="120,380 100,380 120,313" fill="#0D3D0D" opacity="0.5"/>
-<polygon points="120,380 140,380 120,313" fill="#1A5C1A" opacity="0.5"/>
-<polygon points="200,380 180,380 200,326" fill="#0D3D0D" opacity="0.5"/>
-<polygon points="200,380 220,380 200,326" fill="#1A5C1A" opacity="0.5"/>
-<polygon points="280,380 260,380 280,309" fill="#0D3D0D" opacity="0.5"/>
-<polygon points="280,380 300,380 280,309" fill="#1A5C1A" opacity="0.5"/>
-<polygon points="360,380 340,380 360,322" fill="#0D3D0D" opacity="0.5"/>
-<polygon points="360,380 380,380 360,322" fill="#1A5C1A" opacity="0.5"/>
+<rect width="400" height="400" fill="#708090"/>
+<polygon points="50,400 150,260 250,400" fill="#4A5568"/>
+<polygon points="180,400 280,220 380,400" fill="#2D3748"/>
+<polygon points="145,270 150,260 155,270" fill="white"/>
+<polygon points="275,230 280,220 285,230" fill="white"/>
 
 <ellipse cx="115" cy="140" rx="45" ry="50" fill="#32CD32" filter="url(#shadow)"/>
 <ellipse cx="115" cy="140" rx="30" ry="35" fill="#FFB6C1"/>
@@ -69,7 +63,7 @@
 <ellipse cx="285" cy="145" rx="18" ry="22" fill="#FF9999"/>
 <ellipse cx="200" cy="200" rx="110" ry="115" fill="#32CD32" filter="url(#shadow)"/>
 <ellipse cx="180" cy="140" rx="50" ry="30" fill="#7CFC00" opacity="0.3"/>
-<g clip-path="url(#head-clip)"><circle cx="110" cy="110" r="12" fill="#000" opacity="0.12"/><circle cx="259" cy="267" r="12" fill="#000" opacity="0.12"/><circle cx="228" cy="244" r="12" fill="#000" opacity="0.12"/><circle cx="197" cy="221" r="12" fill="#000" opacity="0.12"/><circle cx="166" cy="198" r="12" fill="#000" opacity="0.12"/><circle cx="135" cy="175" r="12" fill="#000" opacity="0.12"/><circle cx="284" cy="152" r="12" fill="#000" opacity="0.12"/><circle cx="253" cy="129" r="12" fill="#000" opacity="0.12"/><circle cx="222" cy="286" r="12" fill="#000" opacity="0.12"/><circle cx="191" cy="263" r="12" fill="#000" opacity="0.12"/></g>
+<g clip-path="url(#head-clip)"><circle cx="110" cy="110" r="12" fill="#000" opacity="0.12"/><circle cx="129" cy="217" r="12" fill="#000" opacity="0.12"/><circle cx="148" cy="144" r="12" fill="#000" opacity="0.12"/><circle cx="167" cy="251" r="12" fill="#000" opacity="0.12"/><circle cx="186" cy="178" r="12" fill="#000" opacity="0.12"/><circle cx="205" cy="285" r="12" fill="#000" opacity="0.12"/><circle cx="224" cy="212" r="12" fill="#000" opacity="0.12"/><circle cx="243" cy="139" r="12" fill="#000" opacity="0.12"/><circle cx="262" cy="246" r="12" fill="#000" opacity="0.12"/><circle cx="281" cy="173" r="12" fill="#000" opacity="0.12"/></g>
 <ellipse cx="200" cy="235" rx="70" ry="60" fill="#FFDAB9"/>
 <ellipse cx="200" cy="250" rx="55" ry="40" fill="#DEB887" opacity="0.3"/>
 <ellipse cx="162" cy="185" rx="22" ry="24" fill="#000" opacity="0.08"/>
