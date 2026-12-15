@@ -1,8 +1,8 @@
 {
-  "dna_hash": "600771b868348017",
+  "dna_hash": "d85803a916589411",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 223,
+  "mutation_count": 224,
   "rarity_score": 21.666666666666668,
   "parent_id": null,
   "traits": {
@@ -15,7 +15,7 @@
       "rarity": "uncommon"
     },
     "accessory": {
-      "value": "monocle",
+      "value": "headphones",
       "rarity": "uncommon"
     },
     "pattern": {
@@ -31,5 +31,5 @@
       "rarity": "common"
     }
   },
-  "last_updated": "2026-12-14T13:43:34.673020"
+  "last_updated": "2026-12-15T19:19:55.128492"
 }
