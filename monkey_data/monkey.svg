@@ -49,10 +49,17 @@
     </linearGradient>
     <clipPath id="head-clip"><ellipse cx="200" cy="200" rx="110" ry="115"/></clipPath>
 </defs>
-<rect width="400" height="400" fill="#F0E68C"/>
-<path d="M0 350 Q100 338 200 350 T400 350" fill="#4169E1" opacity="0.25"/>
-<path d="M0 365 Q100 353 200 365 T400 365" fill="#4169E1" opacity="0.19"/>
-<path d="M0 380 Q100 368 200 380 T400 380" fill="#4169E1" opacity="0.13"/>
+<rect width="400" height="400" fill="#1A4D1A"/>
+<polygon points="40,380 20,380 40,330" fill="#0D3D0D" opacity="0.5"/>
+<polygon points="40,380 60,380 40,330" fill="#1A5C1A" opacity="0.5"/>
+<polygon points="120,380 100,380 120,316" fill="#0D3D0D" opacity="0.5"/>
+<polygon points="120,380 140,380 120,316" fill="#1A5C1A" opacity="0.5"/>
+<polygon points="200,380 180,380 200,302" fill="#0D3D0D" opacity="0.5"/>
+<polygon points="200,380 220,380 200,302" fill="#1A5C1A" opacity="0.5"/>
+<polygon points="280,380 260,380 280,318" fill="#0D3D0D" opacity="0.5"/>
+<polygon points="280,380 300,380 280,318" fill="#1A5C1A" opacity="0.5"/>
+<polygon points="360,380 340,380 360,304" fill="#0D3D0D" opacity="0.5"/>
+<polygon points="360,380 380,380 360,304" fill="#1A5C1A" opacity="0.5"/>
 
 <ellipse cx="115" cy="140" rx="45" ry="50" fill="#32CD32" filter="url(#shadow)"/>
 <ellipse cx="115" cy="140" rx="30" ry="35" fill="#FFB6C1"/>
@@ -62,7 +69,7 @@
 <ellipse cx="285" cy="145" rx="18" ry="22" fill="#FF9999"/>
 <ellipse cx="200" cy="200" rx="110" ry="115" fill="#32CD32" filter="url(#shadow)"/>
 <ellipse cx="180" cy="140" rx="50" ry="30" fill="#7CFC00" opacity="0.3"/>
-<g clip-path="url(#head-clip)"><text x="130" y="130" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="207" y="179" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="144" y="228" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="221" y="137" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="158" y="186" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="235" y="235" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="172" y="144" font-size="16" fill="#FF69B4" opacity="0.4">♥</text></g>
+<g clip-path="url(#head-clip)"><circle cx="200" cy="200" r="100" fill="none" stroke="#000" stroke-width="2" opacity="0.08" stroke-dasharray="15,10"/><circle cx="200" cy="200" r="75" fill="none" stroke="#000" stroke-width="2" opacity="0.08" stroke-dasharray="15,10"/><circle cx="200" cy="200" r="50" fill="none" stroke="#000" stroke-width="2" opacity="0.08" stroke-dasharray="15,10"/><circle cx="200" cy="200" r="25" fill="none" stroke="#000" stroke-width="2" opacity="0.08" stroke-dasharray="15,10"/></g>
 <ellipse cx="200" cy="235" rx="70" ry="60" fill="#FFDAB9"/>
 <ellipse cx="200" cy="250" rx="55" ry="40" fill="#DEB887" opacity="0.3"/>
 <ellipse cx="162" cy="185" rx="22" ry="24" fill="#000" opacity="0.08"/>
